@@ -6,7 +6,7 @@ import it.gov.pagopa.pu.organization.dto.generated.OrganizationCreateDTO;
 import it.gov.pagopa.pu.organization.enums.OrganizationStatus;
 import it.gov.pagopa.pu.organization.exception.common.InvalidValueException;
 import it.gov.pagopa.pu.organization.model.Organization;
-import it.gov.pagopa.pu.organization.util.ErrorCodeConstants;
+import it.gov.pagopa.pu.organization.utils.ErrorCodeConstants;
 import org.apache.commons.lang3.StringUtils;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
@@ -15,8 +15,8 @@ import org.springframework.util.CollectionUtils;
 import java.util.ArrayList;
 import java.util.List;
 
-import static it.gov.pagopa.pu.organization.util.Utilities.*;
-import static it.gov.pagopa.pu.organization.util.Utilities.checkBlankOrNullField;
+import static it.gov.pagopa.pu.organization.utils.Utilities.*;
+import static it.gov.pagopa.pu.organization.utils.Utilities.checkBlankOrNullField;
 
 @Service
 public class OrganizationValidatorService {

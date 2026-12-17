@@ -10,13 +10,13 @@ import it.gov.pagopa.pu.organization.repository.OrganizationStationRepository;
 import it.gov.pagopa.pu.organization.repository.StationRepository;
 import it.gov.pagopa.pu.organization.service.organization.OrganizationEncryptionService;
 import it.gov.pagopa.pu.organization.service.organizationkeys.OrganizationKeysService;
-import it.gov.pagopa.pu.organization.util.ErrorCodeConstants;
+import it.gov.pagopa.pu.organization.utils.ErrorCodeConstants;
 import lombok.RequiredArgsConstructor;
-import org.springframework.stereotype.Component;
+import org.springframework.stereotype.Service;
 
 import java.util.Objects;
 
-@Component
+@Service
 @RequiredArgsConstructor
 public class OrganizationStationMapper {
 

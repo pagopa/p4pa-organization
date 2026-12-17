@@ -3,7 +3,7 @@ package it.gov.pagopa.pu.organization.connector.pagopapayments.mapper;
 import it.gov.pagopa.pu.pagopapayments.dto.generated.PagoPaPaymentsErrorDTO;
 import it.gov.pagopa.pu.organization.config.rest.PuErrorDTO;
 import it.gov.pagopa.pu.organization.dto.generated.ErrorFieldDTO;
-import it.gov.pagopa.pu.organization.util.TestUtils;
+import it.gov.pagopa.pu.organization.utils.TestUtils;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 

@@ -2,7 +2,7 @@ package it.gov.pagopa.pu.organization.config;
 
 import it.gov.pagopa.pu.organization.exception.common.InvalidValueException;
 import it.gov.pagopa.pu.organization.model.OrgSubUnit;
-import it.gov.pagopa.pu.organization.util.ErrorCodeConstants;
+import it.gov.pagopa.pu.organization.utils.ErrorCodeConstants;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;

@@ -14,8 +14,8 @@ import org.springframework.data.domain.Pageable;
 import java.util.Collections;
 import java.util.List;
 
-import static it.gov.pagopa.pu.organization.util.TestUtils.checkNotNullFields;
-import static it.gov.pagopa.pu.organization.util.TestUtils.reflectionEqualsByName;
+import static it.gov.pagopa.pu.organization.utils.TestUtils.checkNotNullFields;
+import static it.gov.pagopa.pu.organization.utils.TestUtils.reflectionEqualsByName;
 import static org.junit.jupiter.api.Assertions.*;
 
 @ExtendWith(MockitoExtension.class)

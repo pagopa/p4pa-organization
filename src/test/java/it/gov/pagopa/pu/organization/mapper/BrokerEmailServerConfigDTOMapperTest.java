@@ -5,7 +5,7 @@ import it.gov.pagopa.pu.organization.dto.generated.EmailServerConfigDTO;
 import it.gov.pagopa.pu.organization.model.Broker;
 import it.gov.pagopa.pu.organization.model.BrokerConfiguration;
 import it.gov.pagopa.pu.organization.service.brokerconfiguration.BrokerConfigurationEncryptionService;
-import it.gov.pagopa.pu.organization.util.TestUtils;
+import it.gov.pagopa.pu.organization.utils.TestUtils;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;

@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.organization.util;
+package it.gov.pagopa.pu.organization.utils;
 
 import io.micrometer.common.util.StringUtils;
 import org.slf4j.MDC;

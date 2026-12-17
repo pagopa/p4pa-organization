@@ -4,11 +4,11 @@ import it.gov.pagopa.pu.organization.dto.generated.PagedPdndClientView;
 import it.gov.pagopa.pu.organization.model.view.PdndClientView;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
-import org.springframework.stereotype.Component;
+import org.springframework.stereotype.Service;
 
 import java.util.Collections;
 
-@Component
+@Service
 @RequiredArgsConstructor
 public class PdndClientViewMapper {
 

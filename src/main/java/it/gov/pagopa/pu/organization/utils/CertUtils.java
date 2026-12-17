@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.organization.util;
+package it.gov.pagopa.pu.organization.utils;
 
 import org.bouncycastle.jce.provider.BouncyCastleProvider;
 

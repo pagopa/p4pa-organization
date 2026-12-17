@@ -2,17 +2,11 @@ package it.gov.pagopa.pu.organization.mapper;
 
 import it.gov.pagopa.pu.organization.dto.generated.BrokerRequestDTO;
 import it.gov.pagopa.pu.organization.model.Broker;
-import it.gov.pagopa.pu.organization.service.brokerkeys.BrokerKeysService;
-import lombok.RequiredArgsConstructor;
-import org.springframework.stereotype.Component;
-import it.gov.pagopa.pu.organization.util.Constants;
+import it.gov.pagopa.pu.organization.utils.Constants;
+import org.springframework.stereotype.Service;
 
-
-@Component
-@RequiredArgsConstructor
+@Service
 public class BrokerMapper {
-
-  private final BrokerKeysService brokerKeysService;
 
   public Broker toModel(BrokerRequestDTO requestDTO) {
     if (requestDTO == null) {

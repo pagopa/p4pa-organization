@@ -1,7 +1,7 @@
 package it.gov.pagopa.pu.organization.config;
 
 import it.gov.pagopa.pu.organization.model.BaseEntity;
-import it.gov.pagopa.pu.organization.util.UtilitiesTest;
+import it.gov.pagopa.pu.organization.utils.UtilitiesTest;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

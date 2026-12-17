@@ -5,9 +5,9 @@ import it.gov.pagopa.pu.organization.model.Broker;
 import it.gov.pagopa.pu.organization.model.BrokerConfiguration;
 import it.gov.pagopa.pu.organization.service.brokerconfiguration.BrokerConfigurationEncryptionService;
 import lombok.RequiredArgsConstructor;
-import org.springframework.stereotype.Component;
+import org.springframework.stereotype.Service;
 
-@Component
+@Service
 @RequiredArgsConstructor
 public class BrokerEmailServerConfigDTOMapper {
 

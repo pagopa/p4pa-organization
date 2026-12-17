@@ -7,7 +7,7 @@ import it.gov.pagopa.pu.organization.exception.custom.BrokerNotFoundException;
 import it.gov.pagopa.pu.organization.model.BrokerKeys;
 import it.gov.pagopa.pu.organization.repository.BrokerKeysRepository;
 import it.gov.pagopa.pu.organization.service.broker.BrokerEncryptionService;
-import it.gov.pagopa.pu.organization.util.TestUtils;
+import it.gov.pagopa.pu.organization.utils.TestUtils;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;
