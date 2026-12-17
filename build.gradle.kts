@@ -73,7 +73,6 @@ val podamVersion = "8.0.2.RELEASE"
 val hibernateCoreVersion = "7.1.18.Final"
 
 // CVE Security dependencies
-val jackson2DatabindVersion = "2.22.3"
 val snappyJavaVersion = "1.1.10.9"
 val lz4JavaVersion = "1.11.4"
 
@@ -106,7 +105,6 @@ dependencies {
   }
 
   // CVE Security dependencies
-  implementation("com.fasterxml.jackson.core:jackson-databind:$jackson2DatabindVersion")
   implementation("org.xerial.snappy:snappy-java:$snappyJavaVersion")
   implementation("at.yawk.lz4:lz4-java:$lz4JavaVersion")
 
