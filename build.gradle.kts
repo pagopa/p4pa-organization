@@ -69,9 +69,6 @@ val kafkaAppender = "0.2.0-RC2"
 val kafkaClientVersion = "4.4.0"
 val podamVersion = "8.0.2.RELEASE"
 
-// Downgrading in order to handle List of enums in SpringDataRest exposed queries (see https://github.com/spring-projects/spring-data-commons/issues/3502)
-val hibernateCoreVersion = "7.1.18.Final"
-
 // CVE Security dependencies
 val snappyJavaVersion = "1.1.10.9"
 val lz4JavaVersion = "1.11.4"
@@ -84,7 +81,6 @@ dependencies {
   implementation("org.springframework.boot:spring-boot-starter-security-oauth2-resource-server")
   implementation("org.springframework.boot:spring-boot-starter-hateoas")
   implementation("org.springframework.boot:spring-boot-starter-data-rest")
-  implementation("org.hibernate.orm:hibernate-core:$hibernateCoreVersion")
   implementation("org.springframework.boot:spring-boot-starter-data-jpa")
   implementation("org.springframework.boot:spring-boot-starter-actuator")
   implementation("io.micrometer:micrometer-tracing-bridge-otel:$micrometerOtelBridgeVersion")
