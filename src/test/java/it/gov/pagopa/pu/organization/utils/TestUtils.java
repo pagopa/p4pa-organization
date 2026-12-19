@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.organization.util;
+package it.gov.pagopa.pu.organization.utils;
 
 
 import lombok.extern.slf4j.Slf4j;

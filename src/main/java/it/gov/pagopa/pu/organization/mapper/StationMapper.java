@@ -4,9 +4,9 @@ import it.gov.pagopa.pu.organization.dto.generated.BrokerRequestDTO;
 import it.gov.pagopa.pu.organization.enums.PagoPaInteractionModel;
 import it.gov.pagopa.pu.organization.model.Station;
 import lombok.RequiredArgsConstructor;
-import org.springframework.stereotype.Component;
+import org.springframework.stereotype.Service;
 
-@Component
+@Service
 @RequiredArgsConstructor
 public class StationMapper {
 

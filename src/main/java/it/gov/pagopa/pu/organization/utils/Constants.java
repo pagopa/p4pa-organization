@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.organization.util;
+package it.gov.pagopa.pu.organization.utils;
 
 import java.time.ZoneId;
 import java.util.TimeZone;
@@ -12,7 +12,7 @@ public class Constants {
   public static final String DEFAULT_IUV_SYSTEM_ID = "00";
 
   public static final String UPDATE_AUDIT_FIELDS_SPEL = "updateDate = :#{T(java.time.LocalDateTime).now()}, " +
-    "updateOperatorExternalId = :#{T(it.gov.pagopa.pu.organization.util.SecurityUtils).getCurrentUserExternalId()}, " +
-    "updateTraceId = :#{T(it.gov.pagopa.pu.organization.util.Utilities).getTraceId()}";
+    "updateOperatorExternalId = :#{T(it.gov.pagopa.pu.organization.utils.SecurityUtils).getCurrentUserExternalId()}, " +
+    "updateTraceId = :#{T(it.gov.pagopa.pu.organization.utils.Utilities).getTraceId()}";
 }
 

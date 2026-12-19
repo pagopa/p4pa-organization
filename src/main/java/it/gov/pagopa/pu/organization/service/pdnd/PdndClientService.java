@@ -18,7 +18,7 @@ import it.gov.pagopa.pu.organization.repository.OrganizationRepository;
 import it.gov.pagopa.pu.organization.repository.PdndClientRepository;
 import it.gov.pagopa.pu.organization.repository.PdndServiceRepository;
 import it.gov.pagopa.pu.organization.repository.view.PdndClientViewRepository;
-import it.gov.pagopa.pu.organization.util.ErrorCodeConstants;
+import it.gov.pagopa.pu.organization.utils.ErrorCodeConstants;
 import jakarta.transaction.Transactional;
 import org.apache.commons.lang3.StringUtils;
 import org.springframework.data.domain.Page;

@@ -23,7 +23,7 @@ import java.util.Collection;
 import java.util.List;
 import java.util.Set;
 
-import static it.gov.pagopa.pu.organization.util.Constants.UPDATE_AUDIT_FIELDS_SPEL;
+import static it.gov.pagopa.pu.organization.utils.Constants.UPDATE_AUDIT_FIELDS_SPEL;
 
 @RepositoryRestResource(path = "org-sub-unit")
 public interface OrgSubUnitRepository extends JpaRepository<OrgSubUnit, OrgSubUnit.OrgSubUnitId> {

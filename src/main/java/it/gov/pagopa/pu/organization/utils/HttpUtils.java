@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.organization.util;
+package it.gov.pagopa.pu.organization.utils;
 
 import it.gov.pagopa.pu.organization.config.rest.HttpClientConfig;
 import org.apache.hc.client5.http.config.ConnectionConfig;

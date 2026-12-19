@@ -2,48 +2,27 @@ package it.gov.pagopa.pu.organization.connector.debtposition.config;
 
 import it.gov.pagopa.pu.organization.config.json.JsonConfig;
 import it.gov.pagopa.pu.organization.connector.BaseApiHolderTest;
-import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
-import org.mockito.Mock;
-import org.mockito.Mockito;
 import org.mockito.junit.jupiter.MockitoExtension;
-import org.springframework.boot.restclient.RestTemplateBuilder;
-import org.springframework.core.ParameterizedTypeReference;
-import org.springframework.web.util.DefaultUriBuilderFactory;
-
-import static org.mockito.Mockito.when;
 
 @ExtendWith(MockitoExtension.class)
 class DebtPositionApisHolderTest extends BaseApiHolderTest {
-
-  @Mock
-  private RestTemplateBuilder restTemplateBuilderMock;
 
   private DebtPositionApisHolder apisHolder;
   private DebtPositionApiClientConfig apiClientConfig;
 
   @BeforeEach
   void setUp() {
-    when(restTemplateBuilderMock.build()).thenReturn(restTemplateMock);
-    when(restTemplateMock.getUriTemplateHandler()).thenReturn(new DefaultUriBuilderFactory());
-
     apiClientConfig = DebtPositionApiClientConfig.builder()
       .baseUrl("http://example.com")
       .maxAttempts(3)
+      .printBodyWhenError(true)
       .build();
-    apisHolder = new DebtPositionApisHolder(apiClientConfig, restTemplateBuilderMock, new JsonConfig().objectMapperJackson3());
+    apisHolder = new DebtPositionApisHolder(apiClientConfig, restClientBuilder, new JsonConfig().objectMapperJackson3());
 
-    verifyHttpClientErrorJsonBodyHandlerConfiguration(apisHolder.getDebtPositionTypeOrgApi(null));
-  }
-
-  @AfterEach
-  void verifyNoMoreInteractions() {
-    Mockito.verifyNoMoreInteractions(
-      restTemplateBuilderMock,
-      restTemplateMock
-    );
+    verifyApplicationNameConfiguration(apisHolder.getDebtPositionTypeOrgApi(null));
   }
 
   @Test
@@ -52,9 +31,17 @@ class DebtPositionApisHolderTest extends BaseApiHolderTest {
       accessToken -> {
         apisHolder.getDebtPositionTypeOrgApi(accessToken)
           .createTechnicalDebtPositionTypeOrg(1L);
-        return voidMock;
-      },
-      new ParameterizedTypeReference<>() {}
+        return null;
+      });
+  }
+
+  @Test
+  void testClientErrorHandling() {
+    assertClientErrorTranscodedWithoutRetry(accessToken -> {
+        apisHolder.getDebtPositionTypeOrgApi(accessToken)
+          .createTechnicalDebtPositionTypeOrg(1L);
+        return null;
+      }
     );
   }
 
@@ -64,9 +51,8 @@ class DebtPositionApisHolderTest extends BaseApiHolderTest {
       accessToken -> {
         apisHolder.getDebtPositionTypeOrgApi(accessToken)
           .createTechnicalDebtPositionTypeOrg(1L);
-        return voidMock;
+        return null;
       },
-      new ParameterizedTypeReference<>() {},
       apisHolder::unload);
   }
 }

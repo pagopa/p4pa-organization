@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.organization.util.faker;
+package it.gov.pagopa.pu.organization.utils.faker;
 
 import it.gov.pagopa.pu.organization.enums.OrganizationAdditionalLanguage;
 import it.gov.pagopa.pu.organization.enums.OrganizationStatus;
