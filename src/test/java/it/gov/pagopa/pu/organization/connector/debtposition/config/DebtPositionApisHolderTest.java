@@ -7,8 +7,6 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.junit.jupiter.MockitoExtension;
 
-import static org.mockito.Mockito.when;
-
 @ExtendWith(MockitoExtension.class)
 class DebtPositionApisHolderTest extends BaseApiHolderTest {
 
@@ -33,7 +31,7 @@ class DebtPositionApisHolderTest extends BaseApiHolderTest {
       accessToken -> {
         apisHolder.getDebtPositionTypeOrgApi(accessToken)
           .createTechnicalDebtPositionTypeOrg(1L);
-        return voidMock;
+        return null;
       });
   }
 
@@ -42,7 +40,7 @@ class DebtPositionApisHolderTest extends BaseApiHolderTest {
     assertClientErrorTranscodedWithoutRetry(accessToken -> {
         apisHolder.getDebtPositionTypeOrgApi(accessToken)
           .createTechnicalDebtPositionTypeOrg(1L);
-        return voidMock;
+        return null;
       }
     );
   }
@@ -53,7 +51,7 @@ class DebtPositionApisHolderTest extends BaseApiHolderTest {
       accessToken -> {
         apisHolder.getDebtPositionTypeOrgApi(accessToken)
           .createTechnicalDebtPositionTypeOrg(1L);
-        return voidMock;
+        return null;
       },
       apisHolder::unload);
   }
