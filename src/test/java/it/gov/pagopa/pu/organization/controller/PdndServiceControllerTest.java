@@ -8,7 +8,7 @@ import it.gov.pagopa.pu.organization.model.PdndService;
 import it.gov.pagopa.pu.organization.model.view.PdndServiceView;
 import it.gov.pagopa.pu.organization.service.pdnd.PdndServiceService;
 import it.gov.pagopa.pu.organization.service.pdnd.PdndServiceUpdaterService;
-import it.gov.pagopa.pu.organization.util.TestUtils;
+import it.gov.pagopa.pu.organization.utils.TestUtils;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

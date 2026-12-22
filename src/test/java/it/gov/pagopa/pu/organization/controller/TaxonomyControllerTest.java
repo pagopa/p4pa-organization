@@ -1,7 +1,7 @@
 package it.gov.pagopa.pu.organization.controller;
 
 import it.gov.pagopa.pu.organization.service.taxonomy.TaxonomyService;
-import it.gov.pagopa.pu.organization.util.TestUtils;
+import it.gov.pagopa.pu.organization.utils.TestUtils;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

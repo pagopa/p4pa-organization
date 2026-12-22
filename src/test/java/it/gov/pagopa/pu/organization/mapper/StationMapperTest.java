@@ -3,7 +3,7 @@ package it.gov.pagopa.pu.organization.mapper;
 import it.gov.pagopa.pu.organization.dto.generated.BrokerRequestDTO;
 import it.gov.pagopa.pu.organization.enums.PagoPaInteractionModel;
 import it.gov.pagopa.pu.organization.model.Station;
-import it.gov.pagopa.pu.organization.util.TestUtils;
+import it.gov.pagopa.pu.organization.utils.TestUtils;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

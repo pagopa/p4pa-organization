@@ -2,7 +2,7 @@ package it.gov.pagopa.pu.organization.config;
 
 import it.gov.pagopa.pu.organization.exception.common.InvalidValueException;
 import it.gov.pagopa.pu.organization.model.OrgSubUnit;
-import it.gov.pagopa.pu.organization.util.ErrorCodeConstants;
+import it.gov.pagopa.pu.organization.utils.ErrorCodeConstants;
 import lombok.extern.slf4j.Slf4j;
 import org.jspecify.annotations.NonNull;
 import org.springframework.context.annotation.Bean;

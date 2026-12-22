@@ -4,7 +4,7 @@ import it.gov.pagopa.pu.organization.connector.pagopapayments.TaxonomyServiceImp
 import it.gov.pagopa.pu.organization.mapper.TaxonomyMapper;
 import it.gov.pagopa.pu.organization.model.Taxonomy;
 import it.gov.pagopa.pu.organization.repository.TaxonomyRepository;
-import it.gov.pagopa.pu.organization.util.DateUtils;
+import it.gov.pagopa.pu.organization.utils.DateUtils;
 import it.gov.pagopa.pu.pagopapayments.dto.generated.TaxonomyDTO;
 import jakarta.transaction.Transactional;
 import lombok.extern.slf4j.Slf4j;

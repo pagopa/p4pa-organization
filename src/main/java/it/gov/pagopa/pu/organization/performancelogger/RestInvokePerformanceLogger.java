@@ -1,7 +1,7 @@
 package it.gov.pagopa.pu.organization.performancelogger;
 
-import it.gov.pagopa.pu.organization.util.SecurityUtils;
-import it.gov.pagopa.pu.organization.util.Utilities;
+import it.gov.pagopa.pu.organization.utils.SecurityUtils;
+import it.gov.pagopa.pu.organization.utils.Utilities;
 import jakarta.annotation.Nonnull;
 import org.springframework.http.HttpRequest;
 import org.springframework.http.client.ClientHttpRequestExecution;
@@ -9,7 +9,7 @@ import org.springframework.http.client.ClientHttpRequestInterceptor;
 import org.springframework.http.client.ClientHttpResponse;
 
 /**
- * It will execute {@link PerformanceLogger} on each RestTemplate invocation
+ * It will execute {@link PerformanceLogger} on each RestClient invocation
  */
 public class RestInvokePerformanceLogger implements ClientHttpRequestInterceptor {
 

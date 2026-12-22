@@ -1,8 +1,8 @@
 package it.gov.pagopa.pu.organization.service.brokerconfiguration;
 
 import it.gov.pagopa.pu.organization.dto.EmailServerConfig;
-import it.gov.pagopa.pu.organization.util.AESUtils;
-import it.gov.pagopa.pu.organization.util.TestUtils;
+import it.gov.pagopa.pu.organization.utils.AESUtils;
+import it.gov.pagopa.pu.organization.utils.TestUtils;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;

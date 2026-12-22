@@ -1,7 +1,7 @@
 package it.gov.pagopa.pu.organization.service.brokerconfiguration;
 
 import it.gov.pagopa.pu.organization.dto.EmailServerConfig;
-import it.gov.pagopa.pu.organization.util.AESUtils;
+import it.gov.pagopa.pu.organization.utils.AESUtils;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;

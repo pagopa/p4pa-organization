@@ -2,9 +2,9 @@ package it.gov.pagopa.pu.organization.mapper;
 
 import it.gov.pagopa.pu.organization.model.Taxonomy;
 import it.gov.pagopa.pu.pagopapayments.dto.generated.TaxonomyDTO;
-import org.springframework.stereotype.Component;
+import org.springframework.stereotype.Service;
 
-@Component
+@Service
 public class TaxonomyMapper {
 
   public Taxonomy toModel(TaxonomyDTO taxonomyDTO) {
