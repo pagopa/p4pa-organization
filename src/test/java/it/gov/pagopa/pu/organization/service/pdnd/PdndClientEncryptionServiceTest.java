@@ -1,6 +1,6 @@
 package it.gov.pagopa.pu.organization.service.pdnd;
 
-import it.gov.pagopa.pu.organization.util.AESUtils;
+import it.gov.pagopa.pu.organization.utils.AESUtils;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

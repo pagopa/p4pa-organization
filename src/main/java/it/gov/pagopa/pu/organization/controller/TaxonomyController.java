@@ -2,7 +2,7 @@ package it.gov.pagopa.pu.organization.controller;
 
 import it.gov.pagopa.pu.organization.controller.generated.TaxonomyApi;
 import it.gov.pagopa.pu.organization.service.taxonomy.TaxonomyService;
-import it.gov.pagopa.pu.organization.util.SecurityUtils;
+import it.gov.pagopa.pu.organization.utils.SecurityUtils;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.RestController;

@@ -1,6 +1,6 @@
 package it.gov.pagopa.pu.organization;
 
-import it.gov.pagopa.pu.organization.util.Constants;
+import it.gov.pagopa.pu.organization.utils.Constants;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.boot.webmvc.autoconfigure.error.ErrorMvcAutoConfiguration;

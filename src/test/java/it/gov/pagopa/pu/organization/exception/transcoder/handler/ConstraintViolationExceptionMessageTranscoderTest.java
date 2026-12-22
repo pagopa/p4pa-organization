@@ -2,7 +2,7 @@ package it.gov.pagopa.pu.organization.exception.transcoder.handler;
 
 import it.gov.pagopa.pu.organization.dto.generated.ErrorFieldDTO;
 import it.gov.pagopa.pu.organization.exception.transcoder.ExceptionMessageTranscoded;
-import it.gov.pagopa.pu.organization.util.TestUtils;
+import it.gov.pagopa.pu.organization.utils.TestUtils;
 import jakarta.validation.*;
 import jakarta.validation.constraints.*;
 import lombok.Data;

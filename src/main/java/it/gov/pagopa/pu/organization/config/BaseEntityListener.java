@@ -1,7 +1,7 @@
 package it.gov.pagopa.pu.organization.config;
 
 import it.gov.pagopa.pu.organization.model.BaseEntity;
-import it.gov.pagopa.pu.organization.util.Utilities;
+import it.gov.pagopa.pu.organization.utils.Utilities;
 import jakarta.persistence.PrePersist;
 import jakarta.persistence.PreUpdate;
 

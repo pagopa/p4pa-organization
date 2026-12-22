@@ -25,8 +25,8 @@ import it.gov.pagopa.pu.organization.repository.taxonomy.TaxonomyOrganizationTyp
 import it.gov.pagopa.pu.organization.service.brokerkeys.BrokerKeysService;
 import it.gov.pagopa.pu.organization.service.organizationkeys.OrganizationKeysService;
 import it.gov.pagopa.pu.organization.service.organizationstation.DefaultOrganizationStationService;
-import it.gov.pagopa.pu.organization.util.TestUtils;
-import it.gov.pagopa.pu.organization.util.faker.OrganizationFaker;
+import it.gov.pagopa.pu.organization.utils.TestUtils;
+import it.gov.pagopa.pu.organization.utils.faker.OrganizationFaker;
 import it.gov.pagopa.pu.workflowhub.dto.generated.MassiveDebtPositionIbanUpdateRequestDTO;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Assertions;
@@ -41,7 +41,7 @@ import uk.co.jemos.podam.api.PodamFactory;
 import java.util.List;
 import java.util.Optional;
 
-import static it.gov.pagopa.pu.organization.util.faker.OrganizationFaker.buildOrganization;
+import static it.gov.pagopa.pu.organization.utils.faker.OrganizationFaker.buildOrganization;
 import static org.junit.jupiter.api.Assertions.*;
 import static org.mockito.Mockito.*;
 
